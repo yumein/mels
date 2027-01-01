@@ -15,6 +15,7 @@
 > [Brave](https://github.com/brave/brave-browser)
 > [闪念笔记](https://github.com/ldlywt/IdeaMemo)
 > [浮墨笔记](https://flomoapp.com)
+> [MIGI日记](https://migi.life)
 > ~~[EhViewer](https://github.com/EhViewer-NekoInverter/EhViewer)~~
  
 > [微信](https://weixin.qq.com/)
