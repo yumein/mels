@@ -64,6 +64,7 @@
 > ~~[闲鱼](https://www.goofish.com/)~~
 > ~~[美团](https://www.meituan.com/)~~
 > [高德](https://amap.com/)
+> [滴滴](https://www.didiglobal.com)
 ## Windows 11 LTSC
 > [MAS](https://github.com/massgravel/Microsoft-Activation-Scripts)
 > [Edge](https://explore.microsoft.com/)
