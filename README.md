@@ -48,7 +48,6 @@
 > ~~[必剪](https://bcut.bilibili.cn/)~~
 
 > ~~[ChatGPT](https://chatgpt.com/)~~
-> ~~[Copilot](https://copilot.microsoft.com/)~~
 > ~~[Gemini](https://gemini.google.com/)~~
 
 > [拼多多](https://pinduoduo.com/)
