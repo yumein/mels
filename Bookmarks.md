@@ -50,7 +50,6 @@
 > [元宝](https://yuanbao.tencent.com/)
 > [DeepSeek](https://chat.deepseek.com/)
 > [KIMI](https://www.kimi.com/)
-> [Copilot](https://copilot.microsoft.com/)
 > [Gemini](https://gemini.google.com/)
 > [ChatGPT](https://chatgpt.com/)
 
