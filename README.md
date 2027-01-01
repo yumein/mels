@@ -35,6 +35,7 @@
 > [优酷](https://youku.com)
 > [爱奇艺](https://www.iqiyi.com)
 > [腾讯视频](https://v.qq.com)
+> [快手](https://m.kuaishou.com)
 > ~~[QQ音乐](https://y.qq.com/)~~
 > ~~[网易云音乐](https://music.163.com/)~~
 > [汽水音乐](https://music.douyin.com/)
