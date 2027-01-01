@@ -28,6 +28,7 @@
  
 > ~~[微博](https://weibo.com/)~~
 > [小红书](https://www.xiaohongshu.com/)
+> [LOFTER](https://www.lofter.com)
 > [B站](https://www.bilibili.com/)
 > [抖音](https://www.douyin.com/)
 > [红果](https://hongguoduanju.com/)
