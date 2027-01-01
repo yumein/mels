@@ -31,6 +31,9 @@
 > [B站](https://www.bilibili.com/)
 > [抖音](https://www.douyin.com/)
 > [红果](https://hongguoduanju.com/)
+> [优酷](https://youku.com)
+> [爱奇艺](https://www.iqiyi.com)
+> [腾讯视频](https://v.qq.com)
 > ~~[QQ音乐](https://y.qq.com/)~~
 > ~~[网易云音乐](https://music.163.com/)~~
 > [汽水音乐](https://music.douyin.com/)
