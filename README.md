@@ -14,6 +14,7 @@
 > [Firefox](https://ftp.mozilla.org/pub/fenix/releases/)
 > [Brave](https://github.com/brave/brave-browser)
 > [闪念笔记](https://github.com/ldlywt/IdeaMemo)
+> [浮墨笔记](https://flomoapp.com)
 > ~~[EhViewer](https://github.com/EhViewer-NekoInverter/EhViewer)~~
  
 > [微信](https://weixin.qq.com/)
